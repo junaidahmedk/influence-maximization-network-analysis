@@ -10,7 +10,10 @@ The project is an **exploratory experiment on a small graph**, not evidence that
 
 ## Read the accompanying article
 
-**[Beyond Connectivity: Rethinking Influence Maximization in Complex Networks](https://medium.com/@codespacejunaid/beyond-connectivity-rethinking-influence-maximization-in-complex-networks-0c299117e305)** — a reader-friendly explanation of the problem, the four algorithm comparisons, major experimental findings, and the balance between influence spread and computational efficiency.
+**Beyond Connectivity: Rethinking Influence Maximization in Complex Networks** — a reader-friendly explanation of the problem, the four algorithm comparisons, major experimental findings, and the balance between influence spread and computational efficiency.
+
+- [Read on Medium](https://medium.com/@codespacejunaid/beyond-connectivity-rethinking-influence-maximization-in-complex-networks-0c299117e305) (original publication)
+- [Read on Substack](https://codespacejunaid.substack.com/p/beyond-connectivity-rethinking-influence) (newsletter version)
 
 ## At a glance
 
