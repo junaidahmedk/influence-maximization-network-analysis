@@ -8,6 +8,10 @@ Using the **Zachary Karate Club** social network and the **Independent Cascade (
 
 The project is an **exploratory experiment on a small graph**, not evidence that any one method is universally best. It does not train a graph neural network or a reinforcement-learning model; those approaches motivate possible extensions.
 
+## Read the accompanying article
+
+**[Beyond Connectivity: Rethinking Influence Maximization in Complex Networks](https://medium.com/@codespacejunaid/beyond-connectivity-rethinking-influence-maximization-in-complex-networks-0c299117e305)** — a reader-friendly explanation of the problem, the four algorithm comparisons, major experimental findings, and the balance between influence spread and computational efficiency.
+
 ## At a glance
 
 | Item | Experimental setup |
