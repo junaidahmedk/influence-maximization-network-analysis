@@ -216,5 +216,4 @@ These works provide background and context; they are not all implemented in this
 4. **Manchanda et al. (2020).** [GCOMB: Learning Budget-constrained Combinatorial Algorithms over Billion-sized Graphs](https://papers.neurips.cc/paper_files/paper/2020/hash/e7532dbeff7ef901f2e70daacb3f452d-Abstract.html) — includes influence maximization as a case study.
 5. **Zachary (1977).** [An Information Flow Model for Conflict and Fission in Small Groups](https://doi.org/10.1086/jar.33.4.3629752) — original Karate Club network study.
 
----
 
