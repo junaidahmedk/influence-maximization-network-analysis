@@ -218,4 +218,3 @@ These works provide background and context; they are not all implemented in this
 
 ---
 
-*AI assistance was used for research organization, programming support, and editorial documentation. Experimental outputs originate from the Python notebook.*
